@@ -1,8 +1,8 @@
 # Publications by Ming-Ching Chang and collaborators
 
-Unmodified PDFs for noncommercial research and reading. See the [publication list](https://mingching.github.io/) and [file sizes and SHA-256 checksums](manifest.json).
+PDFs for noncommercial research and reading. See the [publication list](https://mingching.github.io/) and [file sizes and SHA-256 checksums](manifest.json).
 
-Each file has its own licence, linked below. Credit the authors and retain the original notices. Third-party material may have separate terms. Article licences are printed in the PDFs. Preprint licences are on the corresponding arXiv records. No blanket licence applies to this collection.
+Each file has its own licence, linked below. Credit the authors and retain the original notices. Third-party material may have separate terms. Article licences are identified in the files or on their cover pages. Preprint licences are on the corresponding arXiv records. No blanket licence applies to this collection.
 
 ## Articles
 
@@ -48,6 +48,12 @@ Yu Xiao; Feng-Hao Liu; Yu-Te Ku; Ming-Chien Ho; Chih-Fan Hsu; Ming-Ching Chang; 
 
 [Original source](https://tches.iacr.org/index.php/TCHES/article/download/11931/11790) · [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/) · Unchanged PDF
 
+
+### [Spotting the Fakes: A Deep Dive into GAN-Generated Face Detection](articles/2025-spotting-the-fakes.pdf)
+
+Xin Wang; Ting Yu Tsai; Li Lin; Hui Guo; Shu Hu; Ming-Ching Chang; Pradeep K. Atrey; Siwei Lyu
+
+[Published article](https://doi.org/10.1145/3742786) · [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/) · Accepted manuscript with a citation page and corrected DOI link. The original manuscript contains a placeholder citation. Use the DOI on the cover.
 
 ## Preprints
 

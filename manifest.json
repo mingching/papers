@@ -123,6 +123,25 @@
     "sha256": "5fc9cd140ad67c7e2617cbcf0d48bb3bdbe10b90957b1d458f4cb153f2abd344"
   },
   {
+    "path": "articles/2025-spotting-the-fakes.pdf",
+    "source": "https://doi.org/10.1145/3742786",
+    "license": "https://creativecommons.org/licenses/by/4.0/",
+    "title": "Spotting the Fakes: A Deep Dive into GAN-Generated Face Detection",
+    "authors": [
+      "Xin Wang",
+      "Ting Yu Tsai",
+      "Li Lin",
+      "Hui Guo",
+      "Shu Hu",
+      "Ming-Ching Chang",
+      "Pradeep K. Atrey",
+      "Siwei Lyu"
+    ],
+    "version": "Accepted manuscript with a citation page and corrected DOI link",
+    "bytes": 32412760,
+    "sha256": "0b386b26b0d06e9c84896e51060364727cccc0942c8830efce75154938d86fb6"
+  },
+  {
     "path": "preprints/arxiv-2103.14883v1.pdf",
     "source": "https://arxiv.org/abs/2103.14883v1",
     "license": "https://creativecommons.org/licenses/by/4.0/",
